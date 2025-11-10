@@ -329,7 +329,7 @@ public class GameUI implements Initializable {
             }
             landOnPlanet(destination);
         } else {
-            log("You dont have enough fuel to travel to: " + destination.getName() + "Choose a different route or refuel!");
+            log("You dont have enough fuel to travel to: " + destination.getName() + " Choose a different route or refuel!");
         }
     }
 
