@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="577.0" prefWidth="975.0" style="-fx-background-color: #2A001F;"
+            xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.cosmic_delivery.fxControllers.GameUI">
+    <Pane fx:id="gamePane" layoutX="1.0" layoutY="126.0" prefHeight="450.0" prefWidth="474.0">
+        <ImageView fitHeight="579.0" fitWidth="805.0" layoutX="-329.0" layoutY="-127.0" opacity="0.4"
+                   pickOnBounds="true">
+            <Image url="@../../../images/cosmos.jpg"/>
+        </ImageView>
+        <ImageView fx:id="earthImage" fitHeight="82.0" fitWidth="74.0" layoutX="22.0" layoutY="37.0" pickOnBounds="true"
+                   preserveRatio="true">
+            <Image url="@../../../images/earth.png"/>
+        </ImageView>
+        <ImageView fx:id="marsImage" fitHeight="48.0" fitWidth="49.0" layoutX="386.0" layoutY="39.0" opacity="0.3"
+                   pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/mars.png"/>
+        </ImageView>
+        <ImageView fx:id="neptuneImage" fitHeight="115.0" fitWidth="109.0" layoutX="332.0" layoutY="220.0" opacity="0.3"
+                   pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/neptune.png"/>
+        </ImageView>
+        <ImageView fx:id="venusImage" fitHeight="73.0" fitWidth="74.0" layoutX="22.0" layoutY="274.0" opacity="0.3"
+                   pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/venus.png"/>
+        </ImageView>
+        <Text fill="#9fd5f7" layoutX="35.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Earth">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <Text fill="#f7b695" layoutX="390.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mars">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <Text fill="#6eb5e1" layoutX="353.0" layoutY="357.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Neptune">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <Text fill="#eaa369" layoutX="34.0" layoutY="371.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Venus">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <ImageView fx:id="jupiterImage" fitHeight="73.0" fitWidth="74.0" layoutX="201.0" layoutY="110.0" opacity="0.3"
+                   pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Jupiter.png"/>
+        </ImageView>
+        <Text fill="#ecad91" layoutX="206.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jupiter">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <ImageView fx:id="uranusImage" fitHeight="55.0" fitWidth="59.0" layoutX="210.0" layoutY="283.0" opacity="0.3"
+                   pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/uranus.png"/>
+        </ImageView>
+        <Text fill="#5a98bc" layoutX="208.0" layoutY="357.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Uranus">
+            <font>
+                <Font name="Agency FB Bold" size="24.0"/>
+            </font>
+        </Text>
+        <!--ROUTES -->
+        <Line fx:id="routeEarthMars" endX="264.15240478515625" endY="-92.99998474121094" fill="#ffffff00"
+              layoutX="146.0" layoutY="156.0" startX="-89.37135314941406" startY="-86.71247863769531" stroke="#ffde00"
+              strokeDashOffset="5.0" strokeWidth="2.0" style="-fx-stroke-type: dashed;"/>
+        <Line fx:id="routeEarthJupiter" endX="80.95109558105469" endY="-19.499984741210938" layoutX="156.0"
+              layoutY="166.0" startX="-97.95713806152344" startY="-95.29826354980469" stroke="#ffde00"
+              strokeWidth="2.0"/>
+        <Line fx:id="routeEarthUranus" endX="71.49998474121094" endY="134.5" layoutX="166.0" layoutY="176.0"
+              startX="-109.37135314941406" startY="-106.71247863769531" stroke="#ffde00" strokeWidth="2.0"/>
+        <Line fx:id="routeEarthVenus" endX="-107.50001525878906" endY="134.5" layoutX="166.0" layoutY="176.0"
+              startX="-109.37135314941406" startY="-106.71247863769531" stroke="#ffde00" strokeWidth="2.0"/>
+        <Line fx:id="routeMarsNeptune" endX="38.15240478515625" endY="-69.99998474121094" layoutX="372.0"
+              layoutY="133.0" startX="14.5" startY="140.97760009765625" stroke="#1aff8d" strokeWidth="2.0"
+              visible="false"/>
+        <Line fx:id="routeMarsJupiter" endX="38.15240478515625" endY="-69.99998474121094" layoutX="372.0"
+              layoutY="133.0" startX="-135.0489044189453" startY="13.500015258789062" stroke="#1aff8d" strokeWidth="2.0"
+              visible="false"/>
+        <Line fx:id="routeJupiterUranus" endX="-153.50001525878906" endY="-55.30000305175781" layoutX="391.0"
+              layoutY="202.0" startX="-153.50001525878906" startY="108.5" stroke="RED" strokeWidth="2.0"
+              visible="false"/>
+        <Line fx:id="routeJupiterNeptune" endX="-164.0489044189453" endY="-65.49998474121094" layoutX="401.0"
+              layoutY="212.0" startX="-14.5" startY="61.97760009765625" stroke="RED" strokeWidth="2.0" visible="false"/>
+        <Line fx:id="routeJupiterVenus" endX="-174.0489044189453" endY="-75.49998474121094" layoutX="411.0"
+              layoutY="222.0" startX="-351.0857849121094" startY="89.9141845703125" stroke="RED" strokeWidth="2.0"
+              visible="false"/>
+        <Line fx:id="routeUranusVenus" endX="63.49998474121094" endY="16.5" layoutX="174.0" layoutY="294.0"
+              startX="-115.50001525878906" startY="19.328369140625" stroke="#ff00ea" strokeWidth="2.0" visible="false"/>
+        <Line fx:id="routeUranusNeptune" endX="24.5" endY="-22.02239990234375" layoutX="362.0" layoutY="296.0"
+              startX="-124.50001525878906" startY="14.5" stroke="#ff00ea" strokeWidth="2.0" visible="false"/>
+        <Line fx:id="routeUranusMars" endX="38.15240478515625" endY="-242.99998474121094" layoutX="372.0"
+              layoutY="306.0" startX="-134.50001525878906" startY="4.5" stroke="#ff00ea" strokeWidth="2.0"
+              visible="false"/>
+
+        <ImageView fx:id="spaceshipImage" fitHeight="48.0" fitWidth="67.0" layoutX="40.0" layoutY="47.0" pickOnBounds="true"
+                   preserveRatio="true">
+            <Image url="@../../../images/spaceship.png"/>
+        </ImageView>
+        <TextArea fx:id="logger" layoutX="6.0" layoutY="-117.0" prefHeight="108.0" prefWidth="454.0"
+                  promptText="Logger">
+            <font>
+                <Font name="Agency FB" size="14.0"/>
+            </font>
+        </TextArea>
+    </Pane>
+    <Line endX="-68.60000610351562" endY="517.3999633789062" layoutX="544.0" layoutY="59.0" startX="-70.5999755859375"
+          startY="-60.0" stroke="WHITE"/>
+    <Text fill="#eaeaea" layoutX="656.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" text="COSMIC DELIVERY">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="18.0"/>
+        </font>
+    </Text>
+    <ProgressBar fx:id="fuelBar" layoutX="599.0" layoutY="75.0" prefHeight="18.0" prefWidth="264.0" progress="0.77"
+                 style="-fx-background-color: black;"/>
+    <ComboBox fx:id="destinationCombo" layoutX="503.0" layoutY="200.0" prefHeight="26.0" prefWidth="356.0"
+              promptText="Choose a planet" style="-fx-background-color: white;" visibleRowCount="5"/>
+    <Button fx:id="goButton" layoutX="883.0" layoutY="200.0" mnemonicParsing="false" onAction="#goToPlanet"
+            prefHeight="26.0" prefWidth="74.0" style="-fx-background-color: white;" text="GO">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Button>
+    <Text fill="#eaeaea" layoutX="503.0" layoutY="195.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DESTINATION:">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Text>
+    <Text fill="#eaeaea" layoutX="599.0" layoutY="71.0" strokeType="OUTSIDE" strokeWidth="0.0" text="FUEL TANK:">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Text>
+    <TableView fx:id="routeTable" layoutX="504.0" layoutY="242.0" prefHeight="55.0" prefWidth="454.0">
+        <columns>
+            <TableColumn fx:id="fuelCol" prefWidth="91.0" text="Fuel (liters)"/>
+            <TableColumn fx:id="fuelPriceCol" prefWidth="112.0" text="Fuel price"/>
+            <TableColumn fx:id="PlanetDangerCol" prefWidth="114.0" text="Planet friendly"/>
+            <TableColumn fx:id="routeDangerCol" prefWidth="112.79998779296875" text="Route danger"/>
+        </columns>
+    </TableView>
+    <TableView fx:id="cargoTable" layoutX="503.0" layoutY="324.0" prefHeight="114.0" prefWidth="454.0">
+        <columns>
+            <TableColumn fx:id="cargoNameCol" prefWidth="84.0" text="Cargo"/>
+            <TableColumn fx:id="fromCol" prefWidth="96.0" text="From"/>
+            <TableColumn fx:id="toCol" prefWidth="94.0" text="To"/>
+            <TableColumn fx:id="payCol" prefWidth="62.0" text="Pay $"/>
+            <TableColumn fx:id="onSpaceshipCol" prefWidth="103.0" text="On spaceship"/>
+        </columns>
+    </TableView>
+    <Text fill="#eaeaea" layoutX="503.0" layoutY="314.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LEFT TO DELIVER:">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Text>
+    <Text fill="#eaeaea" layoutX="501.0" layoutY="130.0" strokeType="OUTSIDE" strokeWidth="0.0" text="REFUEL PRICE:">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Text>
+    <TextField fx:id="refuelAmountField" layoutX="503.0" layoutY="136.0" prefHeight="26.0" prefWidth="356.0"
+               promptText="Refuel amount"/>
+    <Button fx:id="refuelButton" layoutX="883.0" layoutY="134.0" mnemonicParsing="false" onAction="#refuel"
+            prefHeight="29.0" prefWidth="74.0" style="-fx-background-color: white;" text="REFUEL">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Button>
+    <Text fill="#eaeaea" layoutX="501.0" layoutY="454.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="AVAILABLE UPGRADES:">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Text>
+    <Button fx:id="upgradeButton" layoutX="499.0" layoutY="539.0" mnemonicParsing="false" onAction="#upgrade"
+            style="-fx-background-color: white;" text="UPGRADE">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="12.0"/>
+        </font>
+    </Button>
+    <CheckBox fx:id="unlimitedFuelCheck" layoutX="503.0" layoutY="464.0" mnemonicParsing="false"
+              text="Unlimited fuel tank 500$" textFill="#eaeaea">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="16.0"/>
+        </font>
+    </CheckBox>
+    <CheckBox fx:id="weaponsCheck" layoutX="503.0" layoutY="500.0" mnemonicParsing="false" text="Weapons 300$"
+              textFill="#eaeaea">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="16.0"/>
+        </font>
+    </CheckBox>
+    <Text fx:id="refuelPriceText" fill="#eaeaea" layoutX="591.0" layoutY="130.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="10$/l">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="14.0"/>
+        </font>
+    </Text>
+    <Text fx:id="fuelText" fill="#eaeaea" layoutX="681.0" layoutY="72.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="150 l / unlimited">
+        <font>
+            <Font name="Berlin Sans FB Demi Bold" size="14.0"/>
+        </font>
+    </Text>
+    <Text fx:id="moneyText" fill="#11ff24" layoutX="898.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="200$">
+        <font>
+            <Font name="Agency FB Bold" size="24.0"/>
+        </font>
+    </Text>
+</AnchorPane>
