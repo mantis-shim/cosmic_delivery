@@ -37,6 +37,12 @@ public class Spaceship {
         this.upgrades = new ArrayList<>();
     }
 
+    public Spaceship() {
+        this.observers = new ArrayList<>();
+        this.money = 0;
+        this.fuel = 0;
+        this.fuelTank = 0;
+    }
 
     public void addObserver(Observer observer) {
         observers.add(observer);

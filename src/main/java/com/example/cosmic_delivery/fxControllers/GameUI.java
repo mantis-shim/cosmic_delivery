@@ -134,7 +134,7 @@ public class GameUI implements Initializable {
     private Map<Route, Line> routeLines = new HashMap<Route, Line>();
     private Map<Upgrade, CheckBox> upgradeChecks = new HashMap<Upgrade, CheckBox>();
     private ObservableList<Cargo> undeliveredCargos = FXCollections.observableArrayList();
-    private int spaceEventChance = 30;
+   // private int spaceEventChance = 30;
 
 
     @Override
@@ -276,6 +276,7 @@ public class GameUI implements Initializable {
         alert.showAndWait();
         disableFXML();
     }
+
     public void setSpaceshipCoordinates(Planet planet) {
         ImageView planetImage = planetImages.get(planet);
         double planetCenterX = planetImage.getLayoutX() + planetImage.getFitWidth() / 2;
@@ -283,6 +284,7 @@ public class GameUI implements Initializable {
         spaceshipImage.setLayoutX(planetCenterX - spaceshipImage.getFitWidth() / 2);
         spaceshipImage.setLayoutY(planetCenterY - spaceshipImage.getFitHeight() / 2);
     }
+
     public void landOnPlanet(Planet planet) {
         log("Landed on: " + planet.getName());
         setSpaceshipCoordinates(planet);
@@ -384,5 +386,4 @@ public class GameUI implements Initializable {
             log("Refuel amount must be a full number!");
         }
     }
-
 }
