@@ -1,10 +1,9 @@
+<h1>Cosmic Delivery</h1>
 On this game you are a courier in space and you have to finish your deliveries. But you have to be careful, not all planets and routes are safe.
 
 Fly a spaceship between planets, pick up cargo and deliver it for money. Fuel costs money and every route has a risk level. On the way, random events such as pirate attacks or fuel leaks can end the game. Spend your earnings on upgrades like weapons or an unlimited fuel tank.
 
-
-
-<img width="1209" height="747" alt="image" src="https://github.com/user-attachments/assets/1d79ddb1-c832-460c-bbf2-afd54b13751b" />
+<img width="1208" height="757" alt="image" src="https://github.com/user-attachments/assets/71237212-679c-4be1-b304-8560a06eb0e2" />
 
 <img width="1212" height="750" alt="image" src="https://github.com/user-attachments/assets/3c357e11-89c2-4542-90b3-07e7898524dc" />
 
